@@ -1,0 +1,40 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Python Virtual Environments
+myenv/
+venv/
+.venv/
+env/
+
+# Python Caches & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Local Vector Databases & Data Artifacts
+app/db/
+data/
+vectorstore/
+vectorstore_chroma/
+*.sqlite3
+
+# IDE & Editor Settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Logs & OS Temporary Files
+*.log
+logs/
+.DS_Store
+Thumbs.db
+desktop.ini
